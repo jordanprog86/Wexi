@@ -40,3 +40,8 @@ Run:
 - Supported formats/codecs depend on how your local `ffmpeg` was compiled.
 - You can pass advanced options in **Extra ffmpeg args** (for example filters or quality tuning).
 
+## Author
+- RONEL TCHOULAYEU
+- C++/QT Developer
+- jordanprog@yahoo.fr
+
